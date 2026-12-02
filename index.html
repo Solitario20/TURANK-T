@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Turan Kit</title>
+
+<style>
+    .contact-section{
+
+padding:80px 20px;
+
+margin-top:80px;
+
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b
+);
+
+}
+
+.contact-card{
+
+max-width:900px;
+
+margin:auto;
+
+padding:50px 30px;
+
+text-align:center;
+
+background:
+rgba(255,255,255,.06);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.1);
+
+border-radius:30px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.25);
+
+}
+
+.contact-card h2{
+
+font-size:38px;
+
+color:white;
+
+margin-bottom:15px;
+
+}
+
+.contact-card p{
+
+color:#cbd5e1;
+
+font-size:17px;
+
+max-width:600px;
+
+margin:auto;
+
+line-height:1.7;
+
+margin-bottom:35px;
+
+}
+
+.social-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.social-btn{
+
+text-decoration:none;
+
+padding:18px 35px;
+
+border-radius:18px;
+
+font-size:18px;
+
+font-weight:700;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+transition:.35s ease;
+
+}
+
+.social-btn span{
+
+font-size:26px;
+
+}
+
+.whatsapp-btn{
+
+background:#25D366;
+
+color:white;
+
+}
+
+.whatsapp-btn:hover{
+
+transform:
+translateY(-5px)
+scale(1.03);
+
+box-shadow:
+0 15px 35px rgba(37,211,102,.45);
+
+}
+
+.instagram-btn{
+
+background:
+linear-gradient(
+45deg,
+#f58529,
+#dd2a7b,
+#8134af,
+#515bd4
+);
+
+color:white;
+
+}
+
+.instagram-btn:hover{
+
+transform:
+translateY(-5px)
+scale(1.03);
+
+box-shadow:
+0 15px 35px rgba(221,42,123,.4);
+
+}
+
+@media(max-width:768px){
+
+.contact-card{
+
+padding:35px 20px;
+
+}
+
+.contact-card h2{
+
+font-size:28px;
+
+}
+
+.social-buttons{
+
+flex-direction:column;
+
+}
+
+.social-btn{
+
+justify-content:center;
+
+width:100%;
+
+}
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#111827;
+overflow-x:hidden;
+}
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 30px;
+
+background:rgba(255,255,255,.95);
+
+backdrop-filter:blur(20px);
+
+border-bottom:1px solid #ececec;
+}
+
+.logo{
+font-size:32px;
+font-weight:900;
+line-height:1;
+}
+
+.header-buttons{
+display:flex;
+gap:12px;
+}
+
+.filterBtn,
+.adminBtn{
+
+background:#0f172a;
+color:white;
+
+border:none;
+
+padding:14px 24px;
+
+border-radius:18px;
+
+font-size:15px;
+font-weight:700;
+
+cursor:pointer;
+
+transition:.25s ease;
+}
+
+.filterBtn:hover,
+.adminBtn:hover{
+
+transform:translateY(-3px);
+
+background:#000;
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.products{
+
+max-width:1500px;
+
+margin:auto;
+
+padding:35px;
+
+display:grid;
+
+grid-template-columns:
+repeat(3,minmax(0,1fr));
+
+gap:35px;
+
+}
+.order-btn{
+
+width:100%;
+
+margin-top:15px;
+
+padding:14px;
+
+border:none;
+
+border-radius:14px;
+
+background:#25D366;
+
+color:white;
+
+font-size:15px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.order-btn:hover{
+
+background:#1fb956;
+
+transform:translateY(-2px);
+
+}
+
+.product-card{
+
+background:white;
+
+border-radius:26px;
+
+overflow:hidden;
+
+border:1px solid #ececec;
+
+box-shadow:
+0 5px 25px rgba(0,0,0,.05);
+
+transition:
+transform .35s ease,
+box-shadow .35s ease;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.10);
+
+}
+
+.product-card img{
+
+width:100%;
+
+aspect-ratio:5/7;
+
+object-fit:cover;
+
+display:block;
+
+transition:
+transform .7s ease;
+
+}
+
+.product-card:hover img{
+
+transform:scale(1.04);
+
+}
+
+.product-info{
+padding:20px;
+}
+
+.product-info h3{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.product-info p{
+color:#64748b;
+line-height:1.6;
+}
+
+.price{
+
+display:block;
+
+margin-top:14px;
+
+font-size:24px;
+
+font-weight:800;
+
+color:#16a34a;
+
+}
+
+.category{
+
+display:inline-block;
+
+margin-top:10px;
+
+padding:8px 14px;
+
+background:#f1f5f9;
+
+border-radius:999px;
+
+font-size:13px;
+
+font-weight:700;
+
+}
+
+.modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.92);
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+.modal img{
+
+max-width:92%;
+max-height:92%;
+
+border-radius:25px;
+
+animation:.25s zoom;
+
+}
+
+.filter-panel,
+.admin-panel{
+
+display:none;
+
+position:fixed;
+
+top:100px;
+right:25px;
+
+width:350px;
+
+background:white;
+
+padding:25px;
+
+border-radius:25px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.15);
+
+z-index:9999;
+
+}
+.whatsapp-btn{
+
+position:fixed;
+
+bottom:25px;
+right:25px;
+
+width:65px;
+height:65px;
+
+border-radius:50%;
+
+background:#25D366;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+z-index:99999;
+
+box-shadow:
+0 10px 30px rgba(37,211,102,.4);
+
+transition:.3s;
+
+}
+
+.whatsapp-btn:hover{
+
+transform:
+scale(1.08);
+
+box-shadow:
+0 15px 35px rgba(37,211,102,.55);
+
+}
+
+.filter-panel input,
+.filter-panel select,
+.admin-panel input{
+
+width:100%;
+
+padding:14px;
+
+margin-top:10px;
+
+border:1px solid #dbe1e8;
+
+border-radius:12px;
+
+}
+
+.filter-panel button,
+.admin-panel button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+@keyframes zoom{
+
+from{
+opacity:0;
+transform:scale(.9);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+/* PLANŞET */
+
+@media(max-width:1100px){
+
+.products{
+
+grid-template-columns:
+repeat(2,minmax(0,1fr));
+
+}
+
+}
+
+/* TELEFON */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:18px;
+
+}
+
+.logo{
+
+font-size:18px;
+
+text-align:center;
+
+}
+
+.header-buttons{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.filterBtn,
+.adminBtn{
+
+flex:1;
+
+max-width:170px;
+
+padding:13px 10px;
+
+}
+.search-box{
+width:100%;
+max-width:none;
+margin:0;
+}
+
+
+
+.products{
+
+grid-template-columns:1fr;
+
+padding:15px;
+
+gap:20px;
+
+}
+
+.product-card{
+
+border-radius:22px;
+
+}
+
+.filter-panel,
+.admin-panel{
+
+top:50%;
+
+left:50%;
+
+right:auto;
+
+transform:
+translate(-50%,-50%);
+
+width:92%;
+
+max-width:400px;
+
+}
+
+}
+.search-box{
+flex:1;
+max-width:500px;
+margin:0 20px;
+}
+
+.search-box input{
+width:100%;
+padding:14px 18px;
+border:1px solid #e5e7eb;
+border-radius:16px;
+font-size:15px;
+outline:none;
+transition:.3s;
+}
+
+.search-box input:focus{
+border-color:#0f172a;
+box-shadow:0 0 0 4px rgba(15,23,42,.08);
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+Turan Kit
+</div>
+<div class="search-box">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Forma axtar...">
+
+</div>
+
+
+<div class="header-buttons">
+
+<button class="filterBtn"
+onclick="openFilter()">
+Filter
+</button>
+
+<button class="adminBtn"
+onclick="openAdmin()">
+Admin Page
+</button>
+
+</div>
+
+</header>
+
+<div class="products" id="products">
+
+
+    
+    <!-- ŞABLONU KOPYALA -->
+    <div class="product-card"
+    data-price="12"
+    data-type="retro">
+    
+        <img
+        src="mal1.png"
+        onclick="showImage(this.src)">
+    
+        <div class="product-info">
+    
+            <h3>Frank Lampard <br> 2008</h3>
+    
+            <p>
+            Standart keyfiyyət. <br> qalan say: 1
+            </p>
+    
+            <span class="price">
+            12 AZN
+            </span>
+    
+            <span class="category">
+            Chealsea
+            </span>
+    
+            <button
+            class="order-btn"
+            onclick="orderProduct('Lampard 2008 Forma')">
+    
+            Sifariş Ver
+    
+            </button>
+    
+        </div>
+    
+    </div>
+    <div class="product-card"
+    data-price="12"
+    data-type="retro">
+    
+        <img
+        src="mal2.png"
+        onclick="showImage(this.src)">
+    
+        <div class="product-info">
+    
+            <h3>Kaka Leite <br> 2007</h3>
+    
+            <p>
+            Standart keyfiyyət. <br> qalan say: 1
+            </p>
+    
+            <span class="price">
+            12 AZN
+            </span>
+    
+            <span class="category">
+            AC Milan
+            </span>
+    
+            <button
+            class="order-btn"
+            onclick="orderProduct('Kaka 2007 Forma')">
+    
+            Sifariş Ver
+    
+            </button>
+    
+        </div>
+    
+    </div>
+    <div class="product-card"
+    data-price="15"
+    data-type="komanda">
+    
+        <img
+        src="mal3.png"
+        onclick="showImage(this.src)">
+    
+        <div class="product-info">
+    
+            <h3>Beşiktaş home kit <br> 2026</h3>
+    
+            <p>
+            A class keyfiyyət. <br> qalan say: 1
+            </p>
+    
+            <span class="price">
+            15 AZN
+            </span>
+    
+            <span class="category">
+           Beşiktaş JK
+            </span>
+    
+            <button
+            class="order-btn"
+            onclick="orderProduct('Beşiktaş 2026 Forma')">
+    
+            Sifariş Ver
+    
+            </button>
+    
+        </div>
+    
+    </div>
+
+</div>
+
+<!-- FILTER -->
+
+<div class="filter-panel"
+id="filterPanel">
+
+<h2>Filter</h2>
+
+<input
+type="number"
+id="minPrice"
+placeholder="Minimum qiymət">
+
+<input
+type="number"
+id="maxPrice"
+placeholder="Maksimum qiymət">
+
+<select id="type">
+
+<option value="all">
+Hamısı
+</option>
+
+<option value="milli">
+Milli
+</option>
+
+<option value="komanda">
+Komanda
+</option>
+
+<option value="retro">
+Retro
+</option>
+
+</select>
+
+<button onclick="applyFilter()">
+Axtar
+</button>
+
+<button onclick="closeFilter()">
+Bağla
+</button>
+
+</div>
+
+<!-- ADMIN -->
+
+<div class="admin-panel"
+id="adminPanel">
+
+<h2>Admin Login</h2>
+
+<input
+type="password"
+id="adminPassword"
+placeholder="Parol">
+
+<button onclick="loginAdmin()">
+Daxil ol
+</button>
+
+<button onclick="closeAdmin()">
+Bağla
+</button>
+
+</div>
+
+<!-- MODAL -->
+
+<div
+class="modal"
+id="imageModal"
+onclick="closeModal()">
+
+<img id="modalImage">
+
+</div>
+<footer class="contact-section">
+
+    <div class="contact-card">
+
+        <h2>Bizimlə Əlaqə</h2>
+
+        <p>
+            Sifariş və suallar üçün aşağıdakı platformalardan mənimlə əlaqə saxlaya bilərsiniz.
+        </p>
+
+        <div class="social-buttons">
+
+            <a href="https://wa.me/994501234567"
+               target="_blank"
+               class="social-btn whatsapp-btn">
+
+                <span></span>
+                💬
+
+            </a>
+
+            <a href="https://instagram.com/seninhesabin"
+               target="_blank"
+               class="social-btn instagram-btn">
+
+                <span>📸</span>
+                Instagram
+
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+const PASSWORD = "osenebusene1907";
+
+function showImage(src){
+
+document.getElementById(
+"imageModal"
+).style.display="flex";
+
+document.getElementById(
+"modalImage"
+).src=src;
+
+}
+
+function closeModal(){
+
+document.getElementById(
+"imageModal"
+).style.display="none";
+
+}
+
+function openFilter(){
+
+document.getElementById(
+"filterPanel"
+).style.display="block";
+
+}
+
+function closeFilter(){
+
+document.getElementById(
+"filterPanel"
+).style.display="none";
+
+}
+
+function openAdmin(){
+
+document.getElementById(
+"adminPanel"
+).style.display="block";
+
+}
+
+function closeAdmin(){
+
+document.getElementById(
+"adminPanel"
+).style.display="none";
+
+}
+
+function loginAdmin(){
+
+let pass=
+document.getElementById(
+"adminPassword"
+).value;
+
+if(pass===PASSWORD){
+
+window.location.href=
+"admin.html";
+
+}else{
+
+alert("Parol səhvdir");
+
+}
+
+}
+
+function applyFilter(){
+
+let min=
+document.getElementById(
+"minPrice"
+).value;
+
+let max=
+document.getElementById(
+"maxPrice"
+).value;
+
+let type=
+document.getElementById(
+"type"
+).value;
+
+let cards=
+document.querySelectorAll(
+".product-card"
+);
+
+cards.forEach(card=>{
+
+let price=
+parseInt(
+card.dataset.price
+);
+
+let productType=
+card.dataset.type;
+
+let show=true;
+
+if(min && price<min)
+show=false;
+
+if(max && price>max)
+show=false;
+
+if(type!="all" &&
+productType!=type)
+show=false;
+
+card.style.display=
+show ? "block" : "none";
+
+});
+
+}
+const searchInput =
+document.getElementById("searchInput");
+
+searchInput.addEventListener(
+"keyup",
+function(){
+
+let value =
+this.value.toLowerCase();
+
+let cards =
+document.querySelectorAll(
+".product-card"
+);
+
+cards.forEach(card=>{
+
+let name =
+card.querySelector("h3")
+.textContent
+.toLowerCase();
+
+if(name.includes(value)){
+
+card.style.display="block";
+
+}else{
+
+card.style.display="none";
+
+}
+
+});
+
+});
+function orderProduct(productName){
+
+let phone =
+"995552344650";
+
+let text =
+encodeURIComponent(
+"Salam. Bu forma ilə maraqlanıram: " +
+productName
+);
+
+window.open(
+`https://wa.me/${phone}?text=${text}`,
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
